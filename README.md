@@ -5,15 +5,16 @@ This repository contains release packages, checksums and documentation only. The
 
 [Get the latest release](https://github.com/GoblinRules/inspectarr-releases/releases/latest)
 
-## New in 1.6.11
+## New in 1.6.12
 
-Finish typing in **Discover** on your phone, then press **Search**. The search box stays above the results.
-Open **Filters** to narrow loaded titles by year, minimum rating and library status. Your choices still apply
-when you load more results or return from a title. Refresh your phone page after updating the host.
+Found a film or show on IMDb, TMDB, Letterboxd, TheTVDB, Trakt, Rotten Tomatoes, JustWatch or Metacritic?
+Click **Add to Inspectarr** in Chrome, Edge or Brave and Inspectarr opens that title in **Discover** with the
+Add form ready. Nothing is added until you press Add. To set it up, open **Settings → About → Browser extension**
+in Inspectarr and follow the steps there. Firefox is not supported.
 
 ## Windows
 
-Download **Inspectarr-Setup-1.6.11.exe**, quit Inspectarr from its tray menu, then run the installer.
+Download **Inspectarr-Setup-1.6.12.exe**, quit Inspectarr from its tray menu, then run the installer.
 For an existing installation in `C:\Program Files\Inspectarr`, choose **Anyone who uses this computer**.
 Keep the same installation folder and scope. Connections and preferences are retained.
 
@@ -27,10 +28,10 @@ Inspectarr needs a logged-in graphical desktop; this is not a headless server pa
 
 ### Debian and Ubuntu
 
-Download **inspectarr_1.6.11_amd64.deb**, then run this in the download folder:
+Download **inspectarr_1.6.12_amd64.deb**, then run this in the download folder:
 
 ```bash
-sudo apt install ./inspectarr_1.6.11_amd64.deb
+sudo apt install ./inspectarr_1.6.12_amd64.deb
 ```
 
 Open **Inspectarr** from your applications menu, or run `inspectarr` as your normal user.
@@ -43,11 +44,11 @@ To remove the application: `sudo apt remove inspectarr`. Settings are retained.
 
 ### AppImage for other Linux desktops
 
-Download **Inspectarr-1.6.11-x86_64.AppImage** into a folder you own:
+Download **Inspectarr-1.6.12-x86_64.AppImage** into a folder you own:
 
 ```bash
-chmod +x Inspectarr-1.6.11-x86_64.AppImage
-./Inspectarr-1.6.11-x86_64.AppImage
+chmod +x Inspectarr-1.6.12-x86_64.AppImage
+./Inspectarr-1.6.12-x86_64.AppImage
 ```
 
 It needs FUSE 2 (`libfuse2` on Debian 12/Ubuntu 22.04, `libfuse2t64` on newer distributions)
@@ -80,13 +81,13 @@ Mint, Pop!_OS, Fedora and other distributions have not been separately tested.
 Each release includes **SHA256SUMS.txt**. Compare your file's hash with its matching line:
 
 ```powershell
-Get-FileHash .\Inspectarr-Setup-1.6.11.exe -Algorithm SHA256
+Get-FileHash .\Inspectarr-Setup-1.6.12.exe -Algorithm SHA256
 ```
 
 On Linux:
 
 ```bash
-sha256sum inspectarr_1.6.11_amd64.deb
+sha256sum inspectarr_1.6.12_amd64.deb
 ```
 
 Downloads and update checks are public; no GitHub account is needed.
