@@ -5,18 +5,17 @@ This repository contains release packages, checksums and documentation only. The
 
 [Get the latest release](https://github.com/GoblinRules/inspectarr-releases/releases/latest)
 
-## New in 1.6.13
+## New in 1.6.14
 
-Manage Deluge downloads from your desktop or paired phone. Open Deluge Web and connect to your daemon,
-then go to **Settings → Connections → Deluge** in the Inspectarr desktop app. Enter the Web UI address
-and password, choose **Test connection**, then **Save**. You can keep qBittorrent connected too.
+Fixed a connection test that could fail after Deluge Web had accepted your password and connected to the daemon.
+If you use a remote seedbox, keep the full HTTPS address you open in your browser, including any path such as `/deluge`.
 
-Open **Deluge** to add a magnet link or torrent file, filter downloads and check progress.
-You can pause, resume, recheck or remove torrents. Removing a torrent keeps your files by default.
+In **Settings → Connections → Deluge**, enter your Web UI address and password, then choose **Test connection**.
+Tick **Enable Deluge** and choose **Save** to show Deluge in the sidebar. Existing connections keep their settings.
 
 ## Windows
 
-Download **Inspectarr-Setup-1.6.13.exe**, quit Inspectarr from its tray menu, then run the installer.
+Download **Inspectarr-Setup-1.6.14.exe**, quit Inspectarr from its tray menu, then run the installer.
 For an existing installation in `C:\Program Files\Inspectarr`, choose **Anyone who uses this computer**.
 Keep the same installation folder and scope. Connections and preferences are retained.
 
@@ -30,10 +29,10 @@ Inspectarr needs a logged-in graphical desktop; this is not a headless server pa
 
 ### Debian and Ubuntu
 
-Download **inspectarr_1.6.13_amd64.deb**, then run this in the download folder:
+Download **inspectarr_1.6.14_amd64.deb**, then run this in the download folder:
 
 ```bash
-sudo apt install ./inspectarr_1.6.13_amd64.deb
+sudo apt install ./inspectarr_1.6.14_amd64.deb
 ```
 
 Open **Inspectarr** from your applications menu, or run `inspectarr` as your normal user.
@@ -46,11 +45,11 @@ To remove the application: `sudo apt remove inspectarr`. Settings are retained.
 
 ### AppImage for other Linux desktops
 
-Download **Inspectarr-1.6.13-x86_64.AppImage** into a folder you own:
+Download **Inspectarr-1.6.14-x86_64.AppImage** into a folder you own:
 
 ```bash
-chmod +x Inspectarr-1.6.13-x86_64.AppImage
-./Inspectarr-1.6.13-x86_64.AppImage
+chmod +x Inspectarr-1.6.14-x86_64.AppImage
+./Inspectarr-1.6.14-x86_64.AppImage
 ```
 
 It needs FUSE 2 (`libfuse2` on Debian 12/Ubuntu 22.04, `libfuse2t64` on newer distributions)
@@ -83,13 +82,13 @@ Mint, Pop!_OS, Fedora and other distributions have not been separately tested.
 Each release includes **SHA256SUMS.txt**. Compare your file's hash with its matching line:
 
 ```powershell
-Get-FileHash .\Inspectarr-Setup-1.6.13.exe -Algorithm SHA256
+Get-FileHash .\Inspectarr-Setup-1.6.14.exe -Algorithm SHA256
 ```
 
 On Linux:
 
 ```bash
-sha256sum inspectarr_1.6.13_amd64.deb
+sha256sum inspectarr_1.6.14_amd64.deb
 ```
 
 Downloads and update checks are public; no GitHub account is needed.
